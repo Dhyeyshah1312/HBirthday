@@ -1,0 +1,1 @@
+{ "headers": [ { "source": "/(songs|voice|z|p|s1|fonts)/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=3600" } ] } ] }
